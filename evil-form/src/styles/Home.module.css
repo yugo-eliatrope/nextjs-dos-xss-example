@@ -1,0 +1,60 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+}
+
+.description {
+  display: inherit;
+  justify-content: inherit;
+  align-items: inherit;
+  font-size: 0.85rem;
+  max-width: var(--max-width);
+  width: 100%;
+  z-index: 2;
+  font-family: var(--font-mono);
+}
+
+.formContainer {
+  max-width: 420px;
+  width: 100%;
+  margin: 24px auto;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.formTitle {
+  margin: 0 0 12px 0;
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.formInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d0d5db;
+}
+
+.formMessage {
+  margin-bottom: 12px;
+  color: #b00020;
+}
+
+.submitButton {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #ff0aadff;
+  color: #fff;
+  cursor: pointer;
+}
